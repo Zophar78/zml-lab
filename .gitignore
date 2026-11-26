@@ -1,0 +1,19 @@
+# Bazel
+bazel-*
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+
+# Models and datasets
+models/
+datasets/
+*.safetensors
+*.gguf
+
+# Python
+__pycache__/
+.venv/

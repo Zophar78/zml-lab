@@ -1,0 +1,16 @@
+
+services:
+  zml:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: zml-lab
+    working_dir: /workspace/zml
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./zml:/workspace/zml
+      - bazel-cache:/root/.cache/bazel
+
+volumes:
+  bazel-cache:
